@@ -25,14 +25,14 @@ export const KANCELARE = [
     adresa: "Hybešova 200/6",
     castObce: "Olomouc-Hodolany",
     mapa: "https://mapy.cz/zakladni?q=Hybe%C5%A1ova%20200%2F6%20Olomouc",
-    mapka: "/propozice-realfamily-next/images/mapa-olomouc.jpg",
+    mapka: "/images/mapa-olomouc.jpg",
   },
   {
     mesto: "Hranice",
     adresa: "Cementářské sídliště 1234",
     castObce: "Hranice",
     mapa: "https://mapy.cz/zakladni?q=Cement%C3%A1%C5%99sk%C3%A9%20s%C3%ADdli%C5%A1t%C4%9B%201234%20Hranice",
-    mapka: "/propozice-realfamily-next/images/mapa-hranice.jpg",
+    mapka: "/images/mapa-hranice.jpg",
   },
 ];
 

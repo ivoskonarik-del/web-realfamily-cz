@@ -26,7 +26,9 @@ export const metadata: Metadata = {
   },
   description:
     "Realitní kancelář z Olomouce. Od roku 2004, přes tisíc uzavřených smluv. Prodej a pronájem nemovitostí, právní servis, ocenění a správa nájemních bytových domů.",
-  robots: { index: false, follow: false },
+  metadataBase: new URL("https://realfamily.cz"),
+  alternates: { canonical: "./" },
+  robots: { index: true, follow: true },
 };
 
 export default function RootLayout({
